@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10080d">
+  <meta name="description" content="Una historia, mil recuerdos y una vida por compartir. Said y Nirel.">
+  <title>Said & Nirel | Nuestra historia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="stars-background" aria-hidden="true"></div>
+
+  <header class="hero" id="inicio">
+    <p class="eyebrow">22 · 12 · 2025 — PARA SIEMPRE</p>
+    <h1>Said <span>&</span> Nirel</h1>
+    <p class="hero-subtitle">Una historia, mil recuerdos y una vida por compartir.</p>
+    <div class="hero-heart">♡</div>
+    <p class="hero-message">
+      Si pudiera volver al día en que te conocí, volvería a elegirte,
+      una y mil veces. Porque mi parte favorita de la vida es
+      compartirla contigo.
+    </p>
+    <a class="main-button" href="#nuestra-historia">Comenzar nuestro viaje</a>
+    <span class="scroll-hint">DESLIZA PARA DESCUBRIR ↓</span>
+  </header>
+
+  <main>
+    <section class="section time-section" id="nuestra-historia">
+      <p class="eyebrow">DESDE AQUEL DÍA</p>
+      <h2>Nuestro tiempo juntos</h2>
+      <p class="section-intro">Todo comenzó el 22 de diciembre de 2025.</p>
+      <div class="counter" id="counter">
+        <div><strong id="days">0</strong><span>DÍAS</span></div>
+        <div><strong id="hours">00</strong><span>HORAS</span></div>
+        <div><strong id="minutes">00</strong><span>MINUTOS</span></div>
+        <div><strong id="seconds">00</strong><span>SEGUNDOS</span></div>
+      </div>
+      <p class="counter-note">Y cada día contigo es un recuerdo más. ♡</p>
+    </section>
+
+    <section class="section memories-section" id="recuerdos">
+      <p class="eyebrow">PEQUEÑOS INSTANTES, GRANDES RECUERDOS</p>
+      <h2>Nuestra historia en fotografías</h2>
+      <p class="section-intro">Momentos que guardaría una y mil veces.</p>
+
+      <div class="memory-grid">
+        <article class="memory-card featured-memory">
+          <img src="assets/nuestro-inicio.jpg" alt="Nuestro recuerdo del 22 de diciembre de 2025">
+          <div class="memory-caption">
+            <span>22 · DICIEMBRE · 2025</span>
+            <h3>El comienzo de nosotros</h3>
+            <p>El día en que comenzamos nuestra historia. Uno de mis recuerdos favoritos.</p>
+          </div>
+        </article>
+
+        <article class="memory-card">
+          <img src="assets/cumpleanos.jpg" alt="Recuerdo del cumpleaños de Said">
+          <div class="memory-caption">
+            <span>03 · JULIO · 2025</span>
+            <h3>Un recuerdo especial</h3>
+            <p>Un momento que forma parte de nuestra historia.</p>
+          </div>
+        </article>
+
+        <article class="memory-card">
+          <img src="assets/san-valentin.jpg" alt="Nuestro San Valentín">
+          <div class="memory-caption">
+            <span>14 · FEBRERO · 2026</span>
+            <h3>Un día para recordar</h3>
+            <p>Un día especial junto a ti.</p>
+          </div>
+        </article>
+
+        <article class="memory-card">
+          <img src="assets/rueda-fortuna.jpg" alt="Nuestro paseo en la rueda de la fortuna">
+          <div class="memory-caption">
+            <span>24 · OCTUBRE · 2026</span>
+            <h3>Un recuerdo en las alturas</h3>
+            <p>Otro instante que quiero conservar contigo.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section letters-section" id="sobres">
+      <p class="eyebrow">SEIS PEQUEÑAS PROMESAS</p>
+      <h2>Cosas que quiero que nunca olvides</h2>
+      <p class="section-intro">Hay cosas que quisiera recordarte todos los días. Abre cada sobre. ♡</p>
+
+      <div class="envelopes-grid">
+        <button class="envelope" data-letter="0">
+          <span class="envelope-icon">✉</span>
+          <span>Para los días difíciles</span>
+          <small>ABRIR SOBRE</small>
+        </button>
+        <button class="envelope" data-letter="1">
+          <span class="envelope-icon">✉</span>
+          <span>Lo importante que eres</span>
+          <small>ABRIR SOBRE</small>
+        </button>
+        <button class="envelope" data-letter="2">
+          <span class="envelope-icon">✉</span>
+          <span>Lo que me haces sentir</span>
+          <small>ABRIR SOBRE</small>
+        </button>
+        <button class="envelope" data-letter="3">
+          <span class="envelope-icon">✉</span>
+          <span>Tus sueños</span>
+          <small>ABRIR SOBRE</small>
+        </button>
+        <button class="envelope" data-letter="4">
+          <span class="envelope-icon">✉</span>
+          <span>Todos nuestros lugares</span>
+          <small>ABRIR SOBRE</small>
+        </button>
+        <button class="envelope final-envelope" data-letter="5" disabled>
+          <span class="envelope-icon">♡</span>
+          <span>Mi último sobre</span>
+          <small>DESCUBRE LOS ANTERIORES</small>
+        </button>
+      </div>
+
+      <p class="letters-progress" id="letters-progress">Has descubierto 0 de 5 mensajes.</p>
+      <div class="letter-reveal" id="letter-reveal" aria-live="polite" hidden>
+        <span class="letter-decoration">♡</span>
+        <p class="eyebrow" id="letter-label">UN MENSAJE PARA TI</p>
+        <h3 id="letter-title"></h3>
+        <p id="letter-text"></p>
+        <button class="text-button" id="close-letter">Cerrar carta</button>
+      </div>
+    </section>
+
+    <section class="section future-section" id="futuro">
+      <p class="eyebrow">TODOS LOS LUGARES, CONTIGO</p>
+      <h2>Un futuro a tu lado</h2>
+      <p class="section-intro">
+        Quiero viajar contigo, conocer diferentes lugares y llenar nuestra
+        historia de aventuras. No se trata solamente de conocer el mundo,
+        sino de tenerte a mi lado mientras lo descubrimos.
+      </p>
+      <div class="beach-image">
+        <img src="assets/playa.jpg" alt="Una playa al atardecer">
+      </div>
+      <h3>Nuestro primer destino: la playa</h3>
+      <p>
+        Imagino caminar contigo por la orilla, ver el atardecer y guardar
+        ese momento para siempre. Ojalá sea el primero de muchísimos viajes.
+      </p>
+      <p class="future-signature">A todos los lugares, contigo. ♡</p>
+    </section>
+
+    <section class="section universe-section" id="universo">
+      <p class="eyebrow">DOS PERSONAS, UN UNIVERSO</p>
+      <h2>Nuestro pequeño universo</h2>
+      <div class="universe-symbol">S <span>♡</span> N</div>
+      <p>
+        De todas las coincidencias que existen en este universo, una de mis
+        favoritas es haberte encontrado. Que nunca nos falten estrellas
+        que mirar ni sueños que compartir. ♡
+      </p>
+    </section>
+
+    <section class="section letter-section" id="carta">
+      <p class="eyebrow">CON TODO MI AMOR</p>
+      <h2>Mi carta para ti</h2>
+      <div class="main-letter">
+        <p>Mi amor, Nirel:</p>
+        <p>
+          Hoy quiero darte las gracias por este primer año juntos y por todo
+          lo que hemos construido. Desde aquel 22 de diciembre de 2025,
+          has sido una parte muy importante de mi vida y me has regalado
+          recuerdos que siempre voy a llevar conmigo.
+        </p>
+        <p>
+          Hay algo que agradezco muchísimo de ti: que, incluso cuando hemos
+          pasado por momentos difíciles, te has mantenido firme a mi lado.
+          Gracias por no rendirte con nosotros, por amarme tal y como soy
+          y por apoyarme en todo.
+        </p>
+        <p>
+          No quiero que pienses que doy por sentado todo lo que haces por mí.
+          Valoro tu paciencia, tu cariño y la manera en que sigues eligiendo
+          estar aquí. Espero también poder darte ese mismo apoyo, amor y
+          seguridad en cada etapa que venga.
+        </p>
+        <p>
+          Si pudiera volver a aquel día y elegir de nuevo, volvería a
+          elegirte a ti. Gracias por este primer año, Nirel. Ojalá sea
+          solamente el primero de muchísimos recuerdos más que nos esperan.
+        </p>
+        <p class="letter-signature">Te amo, Said ♡</p>
+      </div>
+    </section>
+
+    <section class="section final-section" id="ultimo-regalo">
+      <p class="eyebrow">Y ANTES DE TERMINAR...</p>
+      <h2>Un último regalo</h2>
+      <p>Hay algo que quiero que sepas, hoy y todos los días.</p>
+      <button class="main-button" id="final-gift-button">Abrir mi último regalo ♡</button>
+      <div class="final-gift" id="final-gift" hidden>
+        <p>
+          No importa cuánto tiempo pase, cuántos días difíciles atravesemos
+          ni cuántas veces podamos discutir, yo quiero una vida a tu lado.
+        </p>
+        <p>
+          No quiero que nuestra historia sea perfecta, quiero que sea nuestra.
+          Que aprendamos de nuestros errores, que sepamos escucharnos,
+          que sigamos creciendo y que, incluso cuando las cosas no sean
+          fáciles, nunca olvidemos por qué comenzamos.
+        </p>
+        <p>
+          Quiero compartir contigo los días bonitos, pero también construir
+          contigo la tranquilidad de saber que podemos superar los difíciles.
+          Quiero conocer nuevos lugares, cumplir sueños, crear recuerdos
+          y mirar atrás algún día para recordar todo lo que vivimos juntos.
+        </p>
+        <p>
+          No sé exactamente qué nos espera en el futuro, pero sí sé algo:
+          me hace mucha ilusión imaginarlo contigo.
+        </p>
+        <h3>No quiero solamente más tiempo contigo. Quiero una vida contigo.</h3>
+        <div class="universe-symbol">S <span>♡</span> N</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Hecho con amor, para Nirel.</p>
+    <p>22 · 12 · 2025 — Por todos los años que nos esperan. ♡</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
